@@ -8,12 +8,6 @@ const nextConfig: NextConfig = {
   partialPrefetching: false,
   turbopack: {
     root: process.cwd(),
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
   },
   images: {
     remotePatterns: [
