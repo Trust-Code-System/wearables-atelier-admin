@@ -220,6 +220,12 @@ export function LoginForm({
               )}
             </Button>
           </form>
+          <Link
+            href={storefrontHref("/account/forgot-password")}
+            className="mt-5 w-fit text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground"
+          >
+            Forgot your password?
+          </Link>
           <p className="mt-8 flex items-center gap-2 text-xs text-muted-foreground">
             <LockKeyhole size={14} aria-hidden="true" /> Private access for your
             store team.
